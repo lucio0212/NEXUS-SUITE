@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NEXUS SUITE // Centro de Descargas y Utilidades</title>
+  <title>NEXUS SUITE // Centro de Descargas y Utilidades</title>
   <meta name="description" content="NEXUS SUITE: Portal oficial de descarga y actualizaciones de NexusLens y NexusSAT para Windows." />
   <meta name="keywords" content="Nexus Suite, NexusLens, NexusSAT, validador SAT, escáner QR, OCR Windows" />
   <meta property="og:title" content="NEXUS SUITE // Centro de Descargas y Utilidades" />
@@ -44,7 +44,6 @@
       font-family: "Consolas", "Courier New", monospace;
     }
 
-    /* BARRA SUPERIOR HUD */
     header {
       background: rgba(13, 20, 36, 0.9);
       backdrop-filter: blur(10px);
@@ -85,7 +84,6 @@
       font-weight: 700;
     }
 
-    /* HERO */
     .hero {
       max-width: 1120px;
       margin: 0 auto;
@@ -125,7 +123,6 @@
       font-size: 1.05rem;
     }
 
-    /* SECCIÃ“N PRINCIPAL DE PROGRAMAS */
     .container {
       max-width: 1120px;
       margin: 0 auto;
@@ -189,7 +186,8 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.5rem;
+      font-size: 1.4rem;
+      font-weight: 800;
       color: var(--cyan-neon);
     }
 
@@ -238,7 +236,7 @@
     }
 
     .features li::before {
-      content: "â–¸";
+      content: "▸";
       color: var(--green-neon);
       font-weight: bold;
     }
@@ -290,7 +288,6 @@
       cursor: not-allowed;
     }
 
-    /* HISTORIAL DE VERSIONES / ACTUALIZACIONES */
     .changelog-box {
       background: var(--bg-panel);
       border: 1px solid var(--border-dim);
@@ -348,17 +345,17 @@
 
   <header>
     <div class="nav-container">
-      <div class="brand mono">â—ˆ NEXUS SUITE</div>
+      <div class="brand mono">◈ NEXUS SUITE</div>
       <div class="status-pill mono">[ SYS: ONLINE // WINDOWS x64 ]</div>
     </div>
   </header>
 
   <section class="hero">
-    <div class="hero-tag mono">PORTAL OFICIAL DE DISTRIBUCIÃ“N Y ACTUALIZACIONES</div>
-    <h1>Herramientas de AutomatizaciÃ³n <span>NEXUS SUITE</span></h1>
+    <div class="hero-tag mono">PORTAL OFICIAL DE DISTRIBUCIÓN Y ACTUALIZACIONES</div>
+    <h1>Herramientas de Automatización <span>NEXUS SUITE</span></h1>
     <p>
-      Suite de utilidades de escritorio diseÃ±adas para acelerar la verificaciÃ³n documental,
-      lectura Ã³ptica en pantalla y validaciÃ³n fiscal en Windows sin configuraciones complejas.
+      Suite de utilidades de escritorio diseñadas para acelerar la verificación documental,
+      lectura óptica en pantalla y validación fiscal en Windows sin configuraciones complejas.
     </p>
   </section>
 
@@ -366,22 +363,21 @@
     <div class="section-title mono">01 // APLICACIONES DISPONIBLES</div>
 
     <div class="grid-apps">
-      <!-- TARJETA 1: NEXUS LENS -->
       <article class="card">
         <div>
           <div class="card-header">
-            <div class="app-icon mono">âŒ–</div>
+            <div class="app-icon mono">[QR]</div>
             <span class="version-badge mono">v2.0.0</span>
           </div>
           <h2 class="mono">NexusLens</h2>
           <p>
-            EscÃ¡ner de pantalla estilo Google Lens con detecciÃ³n instantÃ¡nea de cÃ³digos QR y reconocimiento Ã³ptico de texto (OCR) en segundo plano.
+            Escáner de pantalla estilo Google Lens con detección instantánea de códigos QR y reconocimiento óptico de texto (OCR) en segundo plano.
           </p>
           <ul class="features">
-            <li>Captura por selecciÃ³n de Ã¡rea con atajo de teclado personalizable</li>
+            <li>Captura por selección de área con atajo de teclado personalizable</li>
             <li>Apertura directa de enlaces QR de constancias en el navegador</li>
-            <li>EjecuciÃ³n silenciosa minimizada en la bandeja del sistema</li>
-            <li>Copiado automÃ¡tico de texto OCR al portapapeles</li>
+            <li>Ejecución silenciosa minimizada en la bandeja del sistema</li>
+            <li>Copiado automático de texto OCR al portapapeles</li>
           </ul>
         </div>
         <div>
@@ -390,31 +386,29 @@
             <span>WIN 10 / 11 (64-bit)</span>
           </div>
           <a
-            id="link-nexuslens"
             class="btn-download mono"
             href="https://github.com/lucio0212/NEXUS-SUITE/releases/latest/download/NexusLens.exe"
           >
-            â¬‡ DESCARGAR NEXUSLENS.EXE
+            ⬇ DESCARGAR NEXUSLENS.EXE
           </a>
         </div>
       </article>
 
-      <!-- TARJETA 2: NEXUS SAT -->
       <article class="card">
         <div>
           <div class="card-header">
-            <div class="app-icon mono">ðŸ›¡</div>
+            <div class="app-icon mono">[SAT]</div>
             <span class="version-badge mono">v4.0.0</span>
           </div>
           <h2 class="mono">NexusSAT</h2>
           <p>
-            Validador individual y por lotes de estatus de registro ante el SAT mediante RFC o CURP con precarga inteligente y exportaciÃ³n a Excel.
+            Validador individual y por lotes de estatus de registro ante el SAT mediante RFC o CURP con precarga inteligente y exportación a Excel.
           </p>
           <ul class="features">
-            <li>Filtro automÃ¡tico extractor de CURP y RFC desde cualquier texto</li>
+            <li>Filtro automático extractor de CURP y RFC desde cualquier texto</li>
             <li>Motor en segundo plano con precarga dual de CAPTCHA</li>
-            <li>ClasificaciÃ³n automÃ¡tica entre Registrados y No Registrados</li>
-            <li>ExportaciÃ³n estructurada a archivo Excel (.xlsx) y portapapeles</li>
+            <li>Clasificación automática entre Registrados y No Registrados</li>
+            <li>Exportación estructurada a archivo Excel (.xlsx) y portapapeles</li>
           </ul>
         </div>
         <div>
@@ -423,30 +417,28 @@
             <span>WIN 10 / 11 + EDGE</span>
           </div>
           <a
-            id="link-nexussat"
             class="btn-download mono"
             href="https://github.com/lucio0212/NEXUS-SUITE/releases/latest/download/NexusSAT.exe"
           >
-            â¬‡ DESCARGAR NEXUSSAT.EXE
+            ⬇ DESCARGAR NEXUSSAT.EXE
           </a>
         </div>
       </article>
 
-      <!-- TARJETA 3: PRÃ“XIMAMENTE -->
       <article class="card">
         <div>
           <div class="card-header">
-            <div class="app-icon mono" style="border-color: #5c4300; color: var(--amber-neon);">â§–</div>
-            <span class="version-badge soon mono">PRÃ“XIMAMENTE</span>
+            <div class="app-icon mono" style="border-color: #5c4300; color: var(--amber-neon);">[ID]</div>
+            <span class="version-badge soon mono">PRÓXIMAMENTE</span>
           </div>
           <h2 class="mono">NexusCURP Batch</h2>
           <p>
-            MÃ³dulo de verificaciÃ³n masiva de certificaciÃ³n de actas y registros CURP en lote con reporte de incidencias.
+            Módulo de verificación masiva de certificación de actas y registros CURP en lote con reporte de incidencias.
           </p>
           <ul class="features">
             <li>Procesamiento masivo desde listas o archivos Excel</li>
-            <li>DetecciÃ³n precisa de estatus certificado vs. no certificado</li>
-            <li>IntegraciÃ³n visual con el ecosistema NEXUS SUITE</li>
+            <li>Detección precisa de estatus certificado vs. no certificado</li>
+            <li>Integración visual con el ecosistema NEXUS SUITE</li>
           </ul>
         </div>
         <div>
@@ -454,12 +446,11 @@
             <span>ESTADO: EN DESARROLLO</span>
             <span>WIN 10 / 11</span>
           </div>
-          <div class="btn-disabled mono">EN CONSTRUCCIÃ“N</div>
+          <div class="btn-disabled mono">EN CONSTRUCCIÓN</div>
         </div>
       </article>
     </div>
 
-    <!-- HISTORIAL DE ACTUALIZACIONES -->
     <div class="section-title mono">02 // REGISTRO DE ACTUALIZACIONES (CHANGELOG)</div>
     <section class="changelog-box">
       <div class="changelog-item">
@@ -468,7 +459,7 @@
           <span class="changelog-date mono">DICIEMBRE 2026</span>
         </div>
         <p class="changelog-desc">
-          Interfaz HUD v4.0 con modo compacto fijable (PIN), precarga paralela de CAPTCHA, filtrado inteligente de RFC/CURP y exportaciÃ³n a Excel con hojas separadas.
+          Interfaz HUD v4.0 con modo compacto fijable (PIN), precarga paralela de CAPTCHA, filtrado inteligente de RFC/CURP y exportación a Excel con hojas separadas.
         </p>
       </div>
       <div class="changelog-item">
@@ -477,16 +468,15 @@
           <span class="changelog-date mono">DICIEMBRE 2026</span>
         </div>
         <p class="changelog-desc">
-          OperaciÃ³n 100% silenciosa sin alertas sonoras, integraciÃ³n nativa con la bandeja del sistema (System Tray) al minimizar y nuevo Ã­cono HUD.
+          Operación silenciosa sin alertas sonoras, integración nativa con la bandeja del sistema (System Tray) al minimizar y nuevo ícono HUD.
         </p>
       </div>
     </section>
   </main>
 
   <footer class="mono">
-    NEXUS SUITE Â© 2026 // INFRAESTRUCTURA DE UTILIDADES DE ESCRITORIO
+    NEXUS SUITE © 2026 // INFRAESTRUCTURA DE UTILIDADES DE ESCRITORIO
   </footer>
 
 </body>
 </html>
-
